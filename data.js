@@ -330,6 +330,196 @@ duration:"1 Hour",
 description:"Modern ghat offering beautiful views of River Ganga.",
 tips:"Good place to relax after sightseeing.",
 maps:"https://maps.google.com/?q=Namo+Ghat+Varanasi"
+},
+
+// ===========================
+// Day 3 - Ayodhya Main Temples
+// ===========================
+
+{
+day:"Day 3 - Ayodhya",
+name:"Shri Ram Janmabhoomi Mandir",
+time:"6:00 AM",
+open:"6:00 AM - 10:00 PM",
+bestTime:"Early Morning",
+distance:"0 KM",
+duration:"2 Hours",
+description:"The birthplace of Lord Shri Ram and the most important pilgrimage site in Ayodhya.",
+tips:"Visit before 7 AM to avoid long queues. Mobile phones and electronic items are not allowed inside.",
+maps:"https://maps.google.com/?q=Shri+Ram+Janmabhoomi+Mandir+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Sita Ki Rasoi",
+time:"8:15 AM",
+open:"8:00 AM - 6:00 PM",
+bestTime:"Morning",
+distance:"250 M from Ram Mandir",
+duration:"30 Minutes",
+description:"Ancient kitchen believed to have been used by Goddess Sita after her marriage.",
+tips:"Can be covered on foot while visiting Ram Mandir.",
+maps:"https://maps.google.com/?q=Sita+Ki+Rasoi+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Dashrath Mahal",
+time:"9:00 AM",
+open:"8:00 AM - 9:00 PM",
+bestTime:"Morning",
+distance:"400 M from Sita Ki Rasoi",
+duration:"45 Minutes",
+description:"The royal palace of King Dashrath, father of Lord Ram.",
+tips:"Photography is allowed in most areas.",
+maps:"https://maps.google.com/?q=Dashrath+Mahal+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Kanak Bhawan",
+time:"10:00 AM",
+open:"8:00 AM - 11:00 AM, 4:30 PM - 9:00 PM",
+bestTime:"Morning",
+distance:"200 M from Dashrath Mahal",
+duration:"45 Minutes",
+description:"Beautiful temple dedicated to Lord Ram and Goddess Sita with golden idols.",
+tips:"Attend the temple bhajans if possible.",
+maps:"https://maps.google.com/?q=Kanak+Bhawan+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Hanuman Garhi",
+time:"11:00 AM",
+open:"5:00 AM - 10:00 PM",
+bestTime:"Morning",
+distance:"350 M from Kanak Bhawan",
+duration:"1 Hour",
+description:"One of Ayodhya's most famous temples dedicated to Lord Hanuman.",
+tips:"Be prepared to climb around 75 steps.",
+maps:"https://maps.google.com/?q=Hanuman+Garhi+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Treta Ke Thakur",
+time:"2:30 PM",
+open:"8:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+bestTime:"Evening",
+distance:"1 KM from Hanuman Garhi",
+duration:"30 Minutes",
+description:"Ancient temple associated with Lord Ram's Ashwamedha Yajna.",
+tips:"Usually less crowded than the main temples.",
+maps:"https://maps.google.com/?q=Treta+Ke+Thakur+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Ram Ki Paidi",
+time:"5:30 PM",
+open:"24 Hours",
+bestTime:"Sunset",
+distance:"900 M from Treta Ke Thakur",
+duration:"1.5 Hours",
+description:"Series of ghats on the banks of River Saryu, famous for evening Aarti and sunset views.",
+tips:"Don't miss the evening Saryu Aarti.",
+maps:"https://maps.google.com/?q=Ram+Ki+Paidi+Ayodhya"
+},
+
+{
+day:"Day 3 - Ayodhya",
+name:"Nageshwarnath Temple",
+time:"7:15 PM",
+open:"5:00 AM - 9:00 PM",
+bestTime:"Evening",
+distance:"500 M from Ram Ki Paidi",
+duration:"30 Minutes",
+description:"Ancient Shiva temple believed to have been established by Kush, son of Lord Ram.",
+tips:"Perfect final stop after the evening Aarti.",
+maps:"https://maps.google.com/?q=Nageshwarnath+Temple+Ayodhya"
+},
+
+// ===========================
+// Day 4 - Ayodhya Nearby
+// ===========================
+
+{
+day:"Day 4 - Ayodhya",
+name:"Tulsi Smarak Bhawan",
+time:"8:30 AM",
+open:"9:00 AM - 6:00 PM",
+bestTime:"Morning",
+distance:"1.5 KM from Ram Mandir",
+duration:"45 Minutes",
+description:"Museum and research center dedicated to Goswami Tulsidas and the Ramcharitmanas.",
+tips:"Visit if interested in history and literature.",
+maps:"https://maps.google.com/?q=Tulsi+Smarak+Bhawan+Ayodhya"
+},
+
+{
+day:"Day 4 - Ayodhya",
+name:"Mani Parvat",
+time:"9:45 AM",
+open:"6:00 AM - 6:00 PM",
+bestTime:"Morning",
+distance:"1.8 KM from Tulsi Smarak Bhawan",
+duration:"45 Minutes",
+description:"Small hill believed to be a fragment of the Sanjeevani mountain carried by Hanuman.",
+tips:"Offers panoramic views of Ayodhya.",
+maps:"https://maps.google.com/?q=Mani+Parvat+Ayodhya"
+},
+
+{
+day:"Day 4 - Ayodhya",
+name:"Valmiki Ramayan Bhawan",
+time:"11:00 AM",
+open:"9:00 AM - 6:00 PM",
+bestTime:"Morning",
+distance:"2 KM from Mani Parvat",
+duration:"45 Minutes",
+description:"Exhibits and artwork depicting scenes from the Ramayana.",
+tips:"Ideal for families and Ramayana enthusiasts.",
+maps:"https://maps.google.com/?q=Valmiki+Ramayan+Bhawan+Ayodhya"
+},
+
+{
+day:"Day 4 - Ayodhya",
+name:"Surya Kund",
+time:"2:00 PM",
+open:"6:00 AM - 8:00 PM",
+bestTime:"Afternoon",
+distance:"5 KM from Valmiki Ramayan Bhawan",
+duration:"45 Minutes",
+description:"Sacred pond associated with the Solar Dynasty of Lord Ram.",
+tips:"A peaceful stop with religious significance.",
+maps:"https://maps.google.com/?q=Surya+Kund+Ayodhya"
+},
+
+{
+day:"Day 4 - Ayodhya",
+name:"Guptar Ghat",
+time:"4:00 PM",
+open:"24 Hours",
+bestTime:"Sunset",
+distance:"4 KM from Surya Kund",
+duration:"1 Hour",
+description:"Sacred ghat where Lord Ram is believed to have taken Jal Samadhi.",
+tips:"Best visited during sunset for a serene atmosphere.",
+maps:"https://maps.google.com/?q=Guptar+Ghat+Ayodhya"
+},
+
+{
+day:"Day 4 - Ayodhya",
+name:"Bharat Kund",
+time:"6:00 PM",
+open:"6:00 AM - 8:00 PM",
+bestTime:"Evening",
+distance:"18 KM from Guptar Ghat",
+duration:"1 Hour",
+description:"Sacred site associated with Bharat, the brother of Lord Ram.",
+tips:"Visit only if you have a private cab or enough time.",
+maps:"https://maps.google.com/?q=Bharat+Kund+Ayodhya"
 }
 
 ];

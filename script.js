@@ -50,7 +50,20 @@ function displayPlaces(){
             place.day === "Day 2 - South Varanasi & Sarnath";
 
         }
+       
+        if(currentFilter === "day3"){
 
+    dayMatch =
+    place.day === "Day 3 - Ayodhya";
+
+}
+
+if(currentFilter === "day4"){
+
+    dayMatch =
+    place.day === "Day 4 - Ayodhya";
+
+}
 
         let searchMatch =
         place.name
