@@ -1,0 +1,335 @@
+const places = [
+
+/* ==========================
+   DAY 1 - OLD VARANASI
+========================== */
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Assi Ghat",
+time:"5:15 AM",
+open:"24 Hours",
+bestTime:"Sunrise (5 AM - 7 AM)",
+distance:"Starting Point",
+duration:"45 Minutes",
+description:"One of the most peaceful ghats in Varanasi. Famous for morning Ganga Aarti, sunrise views and spiritual atmosphere.",
+tips:"Reach early morning for the best sunrise experience.",
+maps:"https://maps.google.com/?q=Assi+Ghat+Varanasi"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Sunrise Boat Ride",
+time:"6:00 AM",
+open:"Early Morning Service",
+bestTime:"Sunrise",
+distance:"Starts from Assi Ghat",
+duration:"1-2 Hours",
+description:"Boat journey on River Ganga covering major ghats and offering beautiful sunrise views.",
+tips:"Negotiate boat price before starting.",
+maps:"https://maps.google.com/?q=Assi+Ghat+Boat+Ride"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Kashi Vishwanath Temple",
+time:"8:00 AM",
+open:"3:00 AM - 11:00 PM",
+bestTime:"Morning",
+distance:"Approx 1.5 KM from boat drop point",
+duration:"1 Hour",
+description:"One of the twelve Jyotirlingas and the most famous Shiva temple in Varanasi.",
+tips:"Carry minimum belongings due to security restrictions.",
+maps:"https://maps.google.com/?q=Kashi+Vishwanath+Temple"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Annapurna Temple",
+time:"8:30 AM",
+open:"6:00 AM - 10:30 PM",
+bestTime:"Morning",
+distance:"100 meters from Kashi Vishwanath Temple",
+duration:"30 Minutes",
+description:"Ancient temple dedicated to Goddess Annapurna, the goddess of food and nourishment.",
+tips:"Visit along with Kashi Vishwanath Temple.",
+maps:"https://maps.google.com/?q=Annapurna+Temple+Varanasi"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Vishwanath Gali",
+time:"8:40 AM",
+open:"Morning to Night",
+bestTime:"Morning",
+distance:"100 meters from Annapurna Temple",
+duration:"45 Minutes",
+description:"Historic narrow lanes filled with shops selling religious items, sweets and souvenirs.",
+tips:"Try local snacks while walking.",
+maps:"https://maps.google.com/?q=Vishwanath+Gali+Varanasi"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Dashashwamedh Ghat",
+time:"9:15 AM",
+open:"24 Hours",
+bestTime:"Evening Aarti",
+distance:"600 meters from Vishwanath Gali",
+duration:"1 Hour",
+description:"The most famous ghat of Varanasi where the spectacular Ganga Aarti takes place.",
+tips:"Reserve a place early for evening Aarti.",
+maps:"https://maps.google.com/?q=Dashashwamedh+Ghat"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Manikarnika Ghat",
+time:"9:40 AM",
+open:"24 Hours",
+bestTime:"Daytime",
+distance:"700 meters from Dashashwamedh Ghat",
+duration:"30 Minutes",
+description:"One of India's oldest cremation ghats and an important spiritual place.",
+tips:"Maintain silence and respect the rituals.",
+maps:"https://maps.google.com/?q=Manikarnika+Ghat"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Nepali Temple",
+time:"10:00 AM",
+open:"8:00 AM - 6:00 PM",
+bestTime:"Morning",
+distance:"800 meters from Manikarnika Ghat",
+duration:"30 Minutes",
+description:"Beautiful wooden temple built in traditional Nepal architecture style.",
+tips:"Photography may be restricted.",
+maps:"https://maps.google.com/?q=Nepali+Temple+Varanasi"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Godowlia Market",
+time:"10:30 AM",
+open:"10:00 AM - 9:00 PM",
+bestTime:"Evening",
+distance:"700 meters from Nepali Temple",
+duration:"1 Hour",
+description:"Busy local market famous for shopping, street food and traditional items.",
+tips:"Best place for local shopping.",
+maps:"https://maps.google.com/?q=Godowlia+Market"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Banarasi Silk Market",
+time:"11:00 AM",
+open:"10:00 AM - 8:00 PM",
+bestTime:"Afternoon",
+distance:"500 meters from Godowlia",
+duration:"1 Hour",
+description:"Famous market for authentic Banarasi sarees and silk products.",
+tips:"Check quality before purchasing.",
+maps:"https://maps.google.com/?q=Banarasi+Silk+Market"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Kaal Bhairav Temple",
+time:"1:30 PM",
+open:"5:00 AM - 1:30 PM and evening",
+bestTime:"Morning",
+distance:"1.8 KM from silk market",
+duration:"45 Minutes",
+description:"Ancient temple dedicated to Kaal Bhairav, considered the guardian deity of Varanasi.",
+tips:"Visit with traditional respect.",
+maps:"https://maps.google.com/?q=Kaal+Bhairav+Temple"
+},
+
+
+{
+day:"Day 1 - Old Varanasi",
+name:"Ganga Aarti",
+time:"6:00 PM / 7:00 PM",
+open:"Evening",
+bestTime:"Sunset",
+distance:"Dashashwamedh Ghat",
+duration:"1-2 Hours",
+description:"A grand spiritual ceremony performed every evening on the banks of River Ganga.",
+tips:"Reach at least 45 minutes early.",
+maps:"https://maps.google.com/?q=Ganga+Aarti+Varanasi"
+},
+
+
+
+/* ==========================
+   DAY 2
+========================== */
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Durga Temple",
+time:"8:00 AM",
+open:"5:00 AM - 12:00 PM, 4:00 PM - 10:00 PM",
+bestTime:"Morning",
+distance:"From hotel area",
+duration:"30 Minutes",
+description:"Historic red colored temple dedicated to Goddess Durga.",
+tips:"Visit during morning hours.",
+maps:"https://maps.google.com/?q=Durga+Temple+Varanasi"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Tulsi Manas Mandir",
+time:"8:30 AM",
+open:"5:30 AM - 9:00 PM",
+bestTime:"Morning",
+distance:"500 meters from Durga Temple",
+duration:"30 Minutes",
+description:"Temple famous for inscriptions of Ramcharitmanas.",
+tips:"Peaceful place for visitors.",
+maps:"https://maps.google.com/?q=Tulsi+Manas+Mandir"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Sankat Mochan Temple",
+time:"9:00 AM",
+open:"5:00 AM - 10:00 PM",
+bestTime:"Morning",
+distance:"600 meters from Tulsi Manas Temple",
+duration:"45 Minutes",
+description:"Popular Hanuman temple and important spiritual destination.",
+tips:"Avoid carrying unnecessary items.",
+maps:"https://maps.google.com/?q=Sankat+Mochan+Temple"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"BHU Campus",
+time:"9:45 AM",
+open:"Daytime",
+bestTime:"Morning",
+distance:"1 KM from Sankat Mochan",
+duration:"1 Hour",
+description:"One of India's largest residential university campuses with beautiful surroundings.",
+tips:"Explore the campus peacefully.",
+maps:"https://maps.google.com/?q=BHU+Varanasi"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"New Vishwanath Temple (BHU)",
+time:"10:00 AM",
+open:"4:00 AM - 9:00 PM",
+bestTime:"Morning",
+distance:"Inside BHU",
+duration:"45 Minutes",
+description:"Beautiful modern Shiva temple located inside BHU campus.",
+tips:"Maintain temple discipline.",
+maps:"https://maps.google.com/?q=New+Vishwanath+Temple+BHU"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Ramnagar Fort",
+time:"11:30 AM",
+open:"10:00 AM - 5:00 PM",
+bestTime:"Afternoon",
+distance:"6 KM from BHU",
+duration:"1 Hour",
+description:"Historic royal palace with museum and vintage collections.",
+tips:"Best visited before evening.",
+maps:"https://maps.google.com/?q=Ramnagar+Fort"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Sarnath",
+time:"2:30 PM",
+open:"6:00 AM - 6:00 PM",
+bestTime:"Evening",
+distance:"10 KM from Ramnagar",
+duration:"2 Hours",
+description:"Important Buddhist pilgrimage site where Buddha delivered his first sermon.",
+tips:"Keep enough time for the complete complex.",
+maps:"https://maps.google.com/?q=Sarnath"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Dhamek Stupa",
+time:"2:45 PM",
+open:"6:00 AM - 6:00 PM",
+bestTime:"Sunset",
+distance:"Inside Sarnath",
+duration:"45 Minutes",
+description:"Ancient Buddhist monument marking the place of Buddha's first teaching.",
+tips:"Best photography time is evening.",
+maps:"https://maps.google.com/?q=Dhamek+Stupa"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Mulagandha Kuti Vihara",
+time:"3:15 PM",
+open:"6:00 AM - 8:00 PM",
+bestTime:"Evening",
+distance:"Near Dhamek Stupa",
+duration:"30 Minutes",
+description:"Peaceful Buddhist temple with beautiful paintings.",
+tips:"Maintain silence.",
+maps:"https://maps.google.com/?q=Mulagandha+Kuti+Vihara"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Sarnath Museum",
+time:"3:45 PM",
+open:"9:00 AM - 5:00 PM",
+bestTime:"Afternoon",
+distance:"Near Sarnath complex",
+duration:"1 Hour",
+description:"Museum containing ancient Buddhist sculptures and artifacts.",
+tips:"Closed on Fridays.",
+maps:"https://maps.google.com/?q=Sarnath+Museum"
+},
+
+
+{
+day:"Day 2 - South Varanasi & Sarnath",
+name:"Namo Ghat",
+time:"5:30 PM",
+open:"24 Hours",
+bestTime:"Sunset",
+distance:"11 KM from Sarnath",
+duration:"1 Hour",
+description:"Modern ghat offering beautiful views of River Ganga.",
+tips:"Good place to relax after sightseeing.",
+maps:"https://maps.google.com/?q=Namo+Ghat+Varanasi"
+}
+
+];

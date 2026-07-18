@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Varanasi Trip Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <section class="top-section">
+
+        <h1>🛕 Varanasi Trip Planner</h1>
+
+        <p class="subtitle">
+            2 Days Spiritual Journey
+        </p>
+
+
+    </section>
+
+    <section class="progress-section">
+
+        <div class="progress-header">
+
+            <span>Trip Progress</span>
+
+            <span id="progressText">
+                0 / 22
+            </span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div
+                class="progress-fill"
+                id="progressFill">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search places...">
+
+    </section>
+
+    <section class="filter-section">
+
+        <button
+            class="filter-btn active"
+            data-filter="all">
+            All
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="day1">
+            Day 1
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="day2">
+            Day 2
+        </button>
+
+    </section>
+
+    <section
+        id="tripContainer">
+
+    </section>
+
+</div>
+
+<script src="data.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
